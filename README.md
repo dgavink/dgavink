@@ -1,7 +1,7 @@
 <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ HEADER ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0B2E,60:5B1A8A,100:C04CFD&height=230&section=header&text=Gavin%20Kahanda&fontSize=64&fontColor=FFFFFF&fontAlignY=35&desc=%3E_%20software%20engineer%20%2F%2F%20ai%20%2F%2F%20cloud%20%2F%2F%20security&descSize=18&descAlignY=55&descColor=C04CFD&animation=fadeIn" width="100%"/>
+<img src="./assets/banner.svg" alt="Hey! I'm Gavin" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=C04CFD&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+Software+Engineer+%7C+AI+Enthusiast;%24+role+--full-stack+%E2%86%92+Full-Stack+Developer;%24+explore+cloud+security+%E2%86%92+Cloud+%26+Security+Explorer;%24+git+commit+-m+%22Building+the+Future%22" alt="Typing SVG"/></a>
 
@@ -44,6 +44,10 @@ me = GavinKahanda()
 me.say_hi()
 ```
 
+<table>
+<tr>
+<td width="55%" valign="middle">
+
 ```yaml
 # current_mission.yml
 ai_ml:
@@ -63,6 +67,13 @@ full_stack:
   - RESTful API design
   - Microservices architecture
 ```
+
+</td>
+<td width="45%" align="center" valign="middle">
+<img src="./assets/dev.svg" alt="Developer at work" width="100%"/>
+</td>
+</tr>
+</table>
 
 <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░ ACHIEVEMENTS ░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
 ## `02` ⟩ Achievements & Recognition
